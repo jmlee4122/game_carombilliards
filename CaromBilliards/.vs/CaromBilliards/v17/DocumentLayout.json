@@ -1,10 +1,42 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Carom Billiards\\CaromBilliards\\",
+  "WorkspaceRootPath": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\CaromBilliards\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Ball.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\objects\\Ball.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Table.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\objects\\Table.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Collider.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\objects\\Collider.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyExtern.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\MyExtern.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\game_framework.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\game_framework.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\game_mode.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\game_mode.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyUtils.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\MyUtils.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyUtils.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2010D28C-A1F1-47EB-B62E-AEBECFEE8AAD}|CaromBilliards.vcxproj|solutionrelative:src\\MyUtils.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +46,123 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "main.cpp",
-              "DocumentMoniker": "D:\\Carom Billiards\\CaromBilliards\\main.cpp",
-              "RelativeDocumentMoniker": "main.cpp",
-              "ToolTip": "D:\\Carom Billiards\\CaromBilliards\\main.cpp",
-              "RelativeToolTip": "main.cpp",
+              "DocumentIndex": 3,
+              "Title": "MyExtern.h",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyExtern.h",
+              "RelativeDocumentMoniker": "src\\MyExtern.h",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyExtern.h",
+              "RelativeToolTip": "src\\MyExtern.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-24T06:57:00.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "game_mode.cpp",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\game_mode.cpp",
+              "RelativeDocumentMoniker": "src\\game_mode.cpp",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\game_mode.cpp",
+              "RelativeToolTip": "src\\game_mode.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-12-24T05:24:40.885Z",
+              "WhenOpened": "2025-12-24T06:54:56.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "game_framework.cpp",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\game_framework.cpp",
+              "RelativeDocumentMoniker": "src\\game_framework.cpp",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\game_framework.cpp",
+              "RelativeToolTip": "src\\game_framework.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-24T06:54:32.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Collider.h",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Collider.h",
+              "RelativeDocumentMoniker": "src\\objects\\Collider.h",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Collider.h",
+              "RelativeToolTip": "src\\objects\\Collider.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-24T06:52:34.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyUtils.h",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyUtils.h",
+              "RelativeDocumentMoniker": "src\\MyUtils.h",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyUtils.h",
+              "RelativeToolTip": "src\\MyUtils.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-24T06:51:48.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MyUtils.cpp",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyUtils.cpp",
+              "RelativeDocumentMoniker": "src\\MyUtils.cpp",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\MyUtils.cpp",
+              "RelativeToolTip": "src\\MyUtils.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-24T06:51:36.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Table.h",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Table.h",
+              "RelativeDocumentMoniker": "src\\objects\\Table.h",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Table.h",
+              "RelativeToolTip": "src\\objects\\Table.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-24T06:51:08.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ball.h",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Ball.h",
+              "RelativeDocumentMoniker": "src\\objects\\Ball.h",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\objects\\Ball.h",
+              "RelativeToolTip": "src\\objects\\Ball.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-24T06:49:44.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\main.cpp",
+              "RelativeDocumentMoniker": "src\\main.cpp",
+              "ToolTip": "D:\\Carom Billiards\\game_carombilliards\\CaromBilliards\\src\\main.cpp",
+              "RelativeToolTip": "src\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-24T06:46:45.312Z",
               "EditorCaption": ""
             }
           ]

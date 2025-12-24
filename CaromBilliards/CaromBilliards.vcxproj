@@ -18,6 +18,26 @@
       <Platform>x64</Platform>
     </ProjectConfiguration>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\game_framework.cpp" />
+    <ClCompile Include="src\game_mode.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\MyUtils.cpp" />
+    <ClCompile Include="src\objects\Ball.cpp" />
+    <ClCompile Include="src\objects\Collider.cpp" />
+    <ClCompile Include="src\objects\Table.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\MyExtern.h" />
+    <ClInclude Include="src\MyUtils.h" />
+    <ClInclude Include="src\objects\Ball.h" />
+    <ClInclude Include="src\objects\Collider.h" />
+    <ClInclude Include="src\objects\Table.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\assets\shaders\fragment.glsl" />
+    <None Include="src\assets\shaders\vertex.glsl" />
+  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
@@ -108,6 +128,7 @@
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalOptions>glew32.lib freeglut.lib %(AdditionalOptions)</AdditionalOptions>
     </Link>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -126,9 +147,6 @@
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
   </ItemDefinitionGroup>
-  <ItemGroup>
-    <ClCompile Include="main.cpp" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

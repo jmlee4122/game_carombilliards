@@ -1,0 +1,30 @@
+# --- Visual Studio & C++ 필수 무시 목록 ---
+
+# Intellisense 및 임시 캐시 파일 (여기가 질문하신 파일들입니다)
+*.ipch
+*.pch
+.vs/
+[Ii]pch/
+
+# 빌드 결과물 (실행 파일 및 디버그 폴더)
+Debug/
+Release/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# 컴파일된 바이너리 및 중간 파일
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.pdb
+*.ilk
+*.aps
+
+# 사용자 설정 파일 (개인 설정이라 공유하면 안 됨)
+*.user
+*.suo
